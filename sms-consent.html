@@ -16,7 +16,7 @@
   </header>
 
   <h1>SMS Consent and Opt-In</h1>
-  <p class="muted">Effective September 9, 2026</p>
+  <p class="muted">Effective December 17, 2026 (first published September 9, 2026)</p>
 
   <p>This page documents how consent is obtained for the Verax Insurance Consulting
   notification program, so that it can be verified rather than taken on trust.</p>
@@ -41,18 +41,26 @@
   <h2>What we send</h2>
   <p>Three kinds of message, and only these three.</p>
   <ul>
-    <li><strong>Operational alerts.</strong> A scheduled job exited with an error, an
-    automated safety check found a problem, or a service the system depends on stopped
-    responding. The message is the machine-generated status line: the component, the fault,
-    and how long ago.</li>
+    <li><strong>Alerts and reminders for the account holder.</strong> A scheduled job
+    exited with an error, an automated safety check found a problem, or a service the system
+    depends on stopped responding &mdash; the message is the machine-generated status line:
+    the component, the fault, and how long ago. Or something Tim Kane has asked his assistant
+    to keep reminding him about until it is done, such as a task to finish or a booking
+    request waiting for his answer.</li>
     <li><strong>Appointment reminders.</strong> The assistant reads Tim Kane's calendar and
     reminds a family member of her medical appointments the day before. Today that reminder
     is delivered as an automated voice call; it is sent as a text to a recipient who is
     enrolled for text.</li>
-    <li><strong>Replies and short relayed messages.</strong> The assistant answers inbound
-    HELP, INFO, STOP and START keywords, and Tim Kane can have it send a short message to
-    another enrolled contact &mdash; a changed meeting time, for example.</li>
+    <li><strong>Replies and short relayed messages.</strong> The assistant answers messages
+    an enrolled person sends it, including the HELP, INFO, STOP and START keywords, and Tim
+    Kane can have it send a short message to another enrolled contact &mdash; a changed
+    meeting time or a travel schedule, for example.</li>
   </ul>
+
+  <p><strong>Links and phone numbers.</strong> A message may include a link or a phone
+  number when its content calls for one: a link to the map, booking or document the message
+  is about, or the number of a business to call. Links are written out in full on the
+  destination's own domain; no link-shortening service is used.</p>
 
   <p><strong>There is no marketing.</strong> Nothing is advertised, promoted, offered or
   sold in any message, and no message is ever sent to a client, a prospect, or anyone who
@@ -179,8 +187,8 @@
 
   <h2>Program disclosures</h2>
   <ul>
-    <li><strong>Purpose:</strong> operational alerts, appointment reminders, and replies,
-    from the personal-assistant automation operated by Verax Insurance Consulting, LLC. No
+    <li><strong>Purpose:</strong> operational alerts and reminders, appointment reminders,
+    and replies and relayed messages, from the personal-assistant automation operated by Verax Insurance Consulting, LLC. No
     marketing, promotion or solicitation of any kind.</li>
     <li><strong>Message frequency:</strong> a few messages per week; more during an active
     alert.</li>
@@ -212,11 +220,13 @@
     <li>&ldquo;Verax Insurance Consulting: FAILED     [daily-briefing] - exit [1] [0.3]h
     ago. Last line: [maton.MatonError: verax connection returned HTTP 401 Unauthorized].
     Reply STOP to opt out, HELP for help.&rdquo;</li>
-    <li>&ldquo;Verax Insurance Consulting: [momentum]: [AAPL] x[22] has NO LIVE STOP
-    ([-118.40]). Reply STOP to opt out, HELP for help.&rdquo;</li>
-    <li>&ldquo;Verax Insurance Consulting: STALE      [position-check] - last succeeded
-    [31.4]h ago, limit [30]h. Scheduled [10:30 ET weekdays]. Reply STOP to opt out, HELP
-    for help.&rdquo;</li>
+    <li>&ldquo;Verax Insurance Consulting: Reminder: [call the body shop about the
+    insurance claim, (941) 555-0142]. Text [FRED DONE] once it's finished. Reply STOP to
+    opt out, HELP for help.&rdquo;</li>
+    <li>&ldquo;Verax Insurance Consulting: [Tommy], from Tim: [map
+    https://www.google.com/maps/search/?api=1&amp;query=Grand+Hyatt+Rio+de+Janeiro - the
+    driver picks us up there at 10:00 AM, in the lobby]. Reply STOP to opt out, HELP for
+    help.&rdquo;</li>
     <li>&ldquo;Verax Insurance Consulting: Hi [first name], this is Tim's assistant with a
     reminder. Tomorrow, [Monday the 21st], you have [an appointment at Max Health] at [1:45
     in the afternoon]. Tim will take you. Have a good day. Reply STOP to opt out, HELP for
